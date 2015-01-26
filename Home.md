@@ -1,0 +1,2 @@
+Welcome to the 2nd-Time-s-A-Charm wiki!
+This is for an assignment, I'm not entirely sure what I'm doing but I think I'm doing everything right, maybe. Anywho, this is at least entertaining, I hope the Prof. explains what the hell this is in class on Monday. Oh jeez now I'm rambling. Crap, um... code, science 100101011011011011011011010101000101010101010101010101010101010101111100000101010101010100001011010010101010010101010001001010100010001010000001. You're welcome.
